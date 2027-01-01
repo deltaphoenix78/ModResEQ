@@ -1,0 +1,47 @@
+{
+  "name": "ModResEQ",
+  "manufacturer": "deltaphoenix78",
+  "version": "1.0.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "DpMr",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ModResEQ",
+  "knobs": [
+    {
+      "parameter": 78,
+      "label": "Ripple"
+    },
+    {
+      "parameter": 11,
+      "label": "Feedback"
+    },
+    {
+      "parameter": 14,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 12,
+      "label": "All"
+    },
+    {
+      "parameter": 40,
+      "label": "Rate"
+    },
+    {
+      "parameter": 15,
+      "label": "Output"
+    }
+  ],
+  "file32": "VST/modreseq-arm32.so",
+  "file64": "VST/modreseq-arm64.so",
+  "description": "ModResEQ: a ten-band resonant equalizer after the Serge VCResEQ, moved by an envelope detector, slopes, smooth and stepped, random and a shift register.",
+  "author": "deltaphoenix78",
+  "url": "",
+  "license": "GPL-3.0-only"
+}
